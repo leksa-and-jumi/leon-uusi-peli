@@ -19,7 +19,7 @@
     "deploy:accounts": "convex deploy"
   },
   "dependencies": {
-    "convex": "^1.49.0",
+    "convex": "^1.51.0",
     "phaser": "^4.2.1"
   },
   "devDependencies": {
